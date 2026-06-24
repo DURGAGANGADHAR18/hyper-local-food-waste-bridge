@@ -26,8 +26,20 @@ Large quantities of food are wasted every day while many people face food shorta
 
 ## Screenshots
 
-The repository contains screenshots demonstrating the application's features and user interface.
+### Available Food Dashboard
+![Available Food](available_food.png)
 
+### Food Donation Page
+![Donate Food](donate_food.png)
+
+### Food Collection Page
+![Collect Food](collect_food.png)
+
+### Donor Registration
+![Donor Registration](donor_registration.png)
+
+### Volunteer Registration
+![Volunteer Registration](volunteer_register.png)
 ## Future Enhancements
 
 * Real-time notifications
